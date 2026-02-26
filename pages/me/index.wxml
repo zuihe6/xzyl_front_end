@@ -1,0 +1,7 @@
+<view class="container">
+  <view class="title">我的</view>
+  <view class="card" style="margin-top: 20rpx;">
+    <view class="subtitle">当前为小程序基础版工程。</view>
+    <view class="subtitle">你可以直接导入微信开发者工具后继续迭代。</view>
+  </view>
+</view>

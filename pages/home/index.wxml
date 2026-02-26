@@ -1,0 +1,19 @@
+<view class="container home">
+  <view class="banner card">
+    <view class="title">走进西藏，开启灵魂之旅</view>
+    <view class="subtitle">可直接在微信开发者工具中导入运行</view>
+  </view>
+
+  <view class="section-title">热门目的地</view>
+  <block wx:for="{{destinations}}" wx:key="name">
+    <view class="card destination">
+      <view class="destination-name">{{item.name}}</view>
+      <view class="subtitle">{{item.desc}}</view>
+    </view>
+  </block>
+
+  <view class="card notice">
+    <view class="notice-title">温馨提示</view>
+    <view class="subtitle">西藏海拔较高，首日建议放缓节奏，注意防晒与保暖。</view>
+  </view>
+</view>
