@@ -1,0 +1,7 @@
+{
+  "name": "西藏野狼旅行社",
+  "description": "西藏野狼旅行社有限公司官方小程序，提供包车租车、定制游、导游预约等一站式西藏旅游服务。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
