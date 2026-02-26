@@ -1,0 +1,9 @@
+<view class="container">
+  <view class="title">服务中心</view>
+  <view class="card" style="margin-top: 20rpx;">
+    <view>• 包车/拼车</view>
+    <view>• 代订酒店</view>
+    <view>• 导游预约</view>
+    <view>• 定制路线</view>
+  </view>
+</view>

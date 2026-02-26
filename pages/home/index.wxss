@@ -1,0 +1,7 @@
+.home { display: flex; flex-direction: column; gap: 20rpx; }
+.banner { background: linear-gradient(120deg, #10b981, #0ea5e9); color: #fff; }
+.banner .subtitle { color: rgba(255, 255, 255, .9); margin-top: 10rpx; }
+.section-title { font-size: 32rpx; font-weight: 700; margin-top: 8rpx; }
+.destination-name { font-size: 30rpx; font-weight: 700; margin-bottom: 8rpx; }
+.notice { border: 2rpx solid #bbf7d0; background: #f0fdf4; }
+.notice-title { color: #047857; font-weight: 700; margin-bottom: 8rpx; }

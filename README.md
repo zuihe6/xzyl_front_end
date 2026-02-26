@@ -1,20 +1,22 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 西藏野狼旅行社（微信小程序工程）
 
-# Run and deploy your AI Studio app
+本仓库已补齐微信小程序基础工程文件，可**直接导入微信开发者工具继续运行**。
 
-This contains everything you need to run your app locally.
+## 直接运行
 
-View your app in AI Studio: https://ai.studio/apps/7e879774-7da0-4d85-9b64-fe4c7156a76d
+1. 打开微信开发者工具
+2. 选择「导入项目」
+3. 项目目录选择当前仓库根目录：`/workspace/xzyl_front_end`
+4. AppID 可先使用测试号（或使用你自己的小程序 AppID）
+5. 点击导入后即可预览（首页/行程/服务/我的 四个 tab）
 
-## Run Locally
+## 关键文件
 
-**Prerequisites:**  Node.js
+- `project.config.json`：开发者工具项目配置
+- `app.json`：全局路由与 tabBar 配置
+- `pages/*`：各页面（WXML/WXSS/JS/JSON）
 
+## 说明
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 现有 `src/` 下 React + Vite 代码保留不变，方便你后续按需迁移。
+- 当前小程序页面为可直接运行的原生小程序版本，可在微信开发者工具内继续开发。
